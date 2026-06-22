@@ -9,7 +9,7 @@
     "check": "node -e \"require('./server.js')\""
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=22"
   },
   "keywords": [],
   "author": "",
