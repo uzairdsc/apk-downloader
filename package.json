@@ -1,0 +1,27 @@
+{
+  "name": "apk-metadata-lookup",
+  "version": "0.1.0",
+  "description": "Play Store APK metadata lookup prototype (metadata only)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "check": "node -e \"require('./server.js')\""
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "express-rate-limit": "^6.11.2",
+    "google-play-scraper": "^9.1.1",
+    "helmet": "^7.2.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
